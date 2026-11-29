@@ -53,7 +53,7 @@ public class FriendlyNeighborhoodDeveloper : Hero
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dniprex&bg_color=0D1117&color=C9D1D9&title_color=E23636&line=E23636&point=1F4E9C&area=true&area_color=E23636&hide_border=true&custom_title=Swing%20Activity" alt="Contribution graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dniprex&theme=github_dark" alt="Contribution graph" />
 </div>
 
 <div align="center">
